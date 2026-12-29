@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://macboost-labs-2027.netlify.app/cursor-ai-2027/">
-    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-=for-the-badge&logo=apple&logoColor=white" alt="Install Cursor Pro 2027">
+    <img src="https://img.shields.io/badge/INSTALL%20ON%20macOS-2027-818CF8?style=for-the-badge&logo=apple&logoColor=white" alt="Install Cursor Pro 2027">
   </a>
 </p>
 
